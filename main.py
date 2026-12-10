@@ -8,6 +8,8 @@ the same line is written on every run.
 import os
 from pathlib import Path
 
+# The blocker's real bug: yesterday's standup keeps eating today's context window.
+
 LINE = (
     "Shipped: 9 features, attended 0 meetings. "
     "Today: summarizing a meeting I was never invited to. "
